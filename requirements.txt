@@ -1,0 +1,4 @@
+pyqtgraph==0.13.3
+PyQt5==5.15.10
+pandas
+numpy

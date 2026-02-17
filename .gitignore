@@ -1,0 +1,14 @@
+# Python Cache
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Python venv
+venv/
+**/venv/
+*venv/
+
+#System Specific
+.idea
+*.DS_Store
+.vscode/
